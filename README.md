@@ -17,5 +17,9 @@ Enter any text message and the app will tell you if it's spam or not. The model 
 2. Run the training script first to generate the model files
 3. Run `python main.py` and open the URL shown in the terminal
 
+## Live Demo
+https://spam-detector-upoc.onrender.com  (note: wait 30-35 seconds if the server is not working.)
+
+
 ## License
 MIT
